@@ -1,0 +1,6 @@
+{
+  "name": "LeadPulse",
+  "description": "Targeted social lead harvester and email discovery workspace for LinkedIn, Facebook, Instagram, and X.com with strict Gmail, Hotmail, Yahoo, and Outlook filtering and live DNS MX verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
